@@ -28,7 +28,7 @@ class NestedSet
     /**
      * The name of default parent id column.
      */
-    const PARENT_ID = 'parent_id';
+    const PARENT_ID = 'nested_set_parent_id';
 
     /**
      * The name of default depth column.
